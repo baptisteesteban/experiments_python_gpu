@@ -1,0 +1,12 @@
+[project]
+name = "experiments_python_gpu"
+version = "0.1.0"
+authors = [{ name = "Baptiste Esteban", email = "baptiste.esteban@epita.fr" }]
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "imageio>=2.37.2",
+    "numba>=0.64.0",
+    "notebook>=7.5.4",
+    "matplotlib>=3.10.8",
+    "numba-cuda>=0.27.0",
+]
